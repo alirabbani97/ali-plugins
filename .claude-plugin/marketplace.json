@@ -10,8 +10,9 @@
     {
       "name": "ui-mockup",
       "source": {
-        "source": "github",
-        "repo": "alirabbani97/ui-mockup",
+        "source": "git-subdir",
+        "url": "https://github.com/alirabbani97/ui-mockup.git",
+        "path": "plugins/ui-mockup",
         "ref": "v0.1.0"
       },
       "description": "Clickable mock-ups of a flow in your own app (web, desktop or mobile): an exact copy of its UI with only the proposed changes wired up, fake data, every state, version chips, comments and Ask AI notes saved in the repo, side-by-side Before/After, a design kit, worktrees and passcode-protected sharing."
